@@ -1,5 +1,9 @@
 # Swift Package Manager for ONNX Runtime
 
+## Mirror notice
+
+This is an independently maintained mirror of Microsoft's MIT-licensed Swift package at its 1.24.2 release. It preserves the upstream source and replaces only the two binary archive URLs with assets attached to this repository's 1.24.2 release. The archives are byte-for-byte copies of the original downloads; their SHA-256 checksums in `Package.swift` are unchanged. This mirror is not an official Microsoft distribution.
+
 A light-weight repository for providing [Swift Package Manager (SPM)](https://www.swift.org/package-manager/) support for [ONNXRuntime](https://github.com/microsoft/onnxruntime). The ONNX Runtime native package is included as a binary dependency of the SPM package.
 
 
